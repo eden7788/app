@@ -493,7 +493,7 @@
 <div class="card owner-s static" id="c2">
 <div class="card-head">
 <div class="step-num" id="n2">2</div>
-<div class="card-info"><strong>Dispatch Info Check</strong><span>Date/Time · Technician Assignment</span></div>
+<div class="card-info"><strong>Dispatch Info Check</strong><span>On-site Check Items · Customer Info Entry</span></div>
 <span class="chip chip-s">SeedN</span>
 <svg class="chevron" viewbox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
 </div>
@@ -605,68 +605,20 @@
 <button class="done-btn" id="db7" onclick="markDone(event,7)">✓ Done</button>
 </div></div>
 </div>
-<!-- 8. 기기 설치 (협력사 - 단계 추가 및 센서 멘트 수정) -->
+<!-- 8. 기기 매칭 (협력사) -->
 <div class="card owner-p" id="c8" onclick="toggle(8)">
 <div class="card-head">
 <div class="step-num" id="n8">8</div>
-<div class="card-info"><strong>② Device Installation</strong><span>Controller · Hub · Sensor</span></div>
-<span class="chip chip-p">Partner</span>
-<svg class="chevron" viewbox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
-</div>
-<div class="panel"><div class="panel-inner">
-<div class="sec-title">Controller Installation</div>
-<ul class="chklist" id="cl8">
-<li class="chk-row" onclick="check(event,'cl8',0,8)"><div class="chk-box"></div><div><span class="chk-text">Insert the batteries into the controller.</span></div></li>
-<li class="chk-row" onclick="check(event,'cl8',1,8)"><div class="chk-box"></div><div><span class="chk-text">Select the protocol matching the AC manufacturer.</span><div class="sub-note">Samsung: C / LG: A / Carrier: try each protocol one by one to find the one that works.</div></div></li>
-<li class="chk-row" onclick="check(event,'cl8',2,8)"><div class="chk-box"></div><span class="chk-text">Bring the controller close to the AC and run a Bluetooth-based control test. (standalone test, no hub registration)</span></li>
-<div class="video-card" onclick="openVideo('c-test.mp4','블루투스 제어 테스트 예시')">
-<div class="video-thumb-wrap"><div class="video-play"></div></div>
-<div class="video-label">Bluetooth Control Test Example (tap to play video)</div>
-</div>
-<li class="chk-row" onclick="check(event,'cl8',3,8)"><div class="chk-box"></div><span class="chk-text">Check that the controlled values match the AC's LED display (temperature, fan speed).</span></li>
-<li class="chk-row" onclick="check(event,'cl8',4,8)"><div class="chk-box"></div><div><span class="chk-text">Attach the controller facing the IR receiver.</span><div class="sub-note">Install parallel to the IR receiver / not over the filter / apply an appropriate amount of silicone / fix firmly to prevent falling.</div></div></li>
-<button class="ppt-btn" onclick="openPpt(event)">View Install Example</button>
-<li class="chk-row" onclick="check(event,'cl8',5,8)"><div class="chk-box"></div><span class="chk-text">After attaching, run the control test once more to confirm normal operation.</span></li>
-</ul>
-<div class="sec-title">Hub Installation</div>
-<ul class="chklist" id="cl8b">
-<li class="chk-row" onclick="check(event,'cl8b',0,8)"><div class="chk-box"></div><span class="chk-text">Check the signal strength (dBm) with the controllers and sensors, and choose a spot with a good signal.</span></li>
-<li class="chk-row" onclick="check(event,'cl8b',1,8)"><div class="chk-box"></div><div><span class="chk-text">Fix the hub in place.</span><div class="sub-note">Install in an open spot with good signal (not in enclosed spaces like drawers) / fix firmly so it doesn't move.</div></div></li>
-</ul>
-<button class="ppt-btn" onclick="openPpt(event)">View Install Example</button>
-<div class="sec-title">Sensor Installation</div>
-<ul class="chklist" id="cl8c">
-<li class="chk-row" onclick="check(event,'cl8c',0,8)"><div class="chk-box"></div><span class="chk-text">Insert the batteries into the sensor.</span></li>
-<li class="chk-row" onclick="check(event,'cl8c',1,8)"><div class="chk-box"></div><div><span class="chk-text">Attach the sensor near the matched AC per the installation standards.</span><div class="sub-note">Avoid outside air, direct airflow, metal plates, heat-emitting devices, and entrances / install in an open spot / keep it visually aligned / seated: 1.3m from floor / standing: 1.5m.</div></div></li>
-</ul>
-<button class="ppt-btn" onclick="openPpt(event)">View Install Example</button>
-<div class="sec-title">Optional — Additional SeedN Router Install</div>
-<ul class="chklist" id="cl9c">
-<li class="chk-row" onclick="check(event,'cl9c',0,8)"><div class="chk-box"></div><span class="chk-text">Skip this item if the customer's own router is used.</span></li>
-<li class="chk-row" onclick="check(event,'cl9c',1,8)"><div class="chk-box"></div><div><span class="chk-text">Install an additional SeedN router.</span><div class="sub-note">Connect to the main router by cable (if wireless, a reason must be shared) / attach sticker / complete setup / verify normal communication.</div></div></li>
-</ul>
-<div class="ppt-row">
-<button class="ppt-btn" onclick="openPpt(event,'https://docs.google.com/presentation/d/12HZrbRERfryCQXImDqffDcD9hFtehrvX/preview')">View Install Example</button>
-<button class="ppt-btn" onclick="openPpt(event,'https://docs.google.com/presentation/d/1PpMdTmujSE-3FShN8LdEnTMEDSfHw1ZN/preview')">View Setup Guide</button>
-</div>
-<div class="step-prog" id="sp8" style="display:none"><div class="step-prog-label" id="sl8"></div><div class="step-prog-bar"><div class="step-prog-fill" id="sf8"></div></div></div>
-<button class="done-btn" id="db8" onclick="markDone(event,8)">✓ Done</button>
-</div></div>
-</div>
-<!-- 9. 기기 매칭 (협력사) -->
-<div class="card owner-p" id="c9" onclick="toggle(9)">
-<div class="card-head">
-<div class="step-num" id="n9">9</div>
-<div class="card-info"><strong>③ Device Matching</strong><span>Wi-Fi registration · Add devices</span></div>
+<div class="card-info"><strong>② Device Matching</strong><span>Wi-Fi registration · Add devices</span></div>
 <span class="chip chip-p">Partner</span>
 <svg class="chevron" viewbox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
 </div>
 <div class="panel"><div class="panel-inner">
 <div class="sec-title">Hub Wi-Fi Registration</div>
 <ul class="chklist" id="cl9">
-<li class="chk-row" onclick="check(event,'cl9',0,9)"><div class="chk-box"></div><span class="chk-text">Select the hub in the app and go to the Wi-Fi registration screen.</span></li>
-<li class="chk-row" onclick="check(event,'cl9',1,9)"><div class="chk-box"></div><div><span class="chk-text">Select the Wi-Fi network to use and enter the password.</span><div class="sub-note">Galaxy (Android): available Wi-Fi list is shown automatically / iPhone (iOS): the device must already be connected to the target Wi-Fi.</div></div></li>
-<li class="chk-row" onclick="check(event,'cl9',2,9)"><div class="chk-box"></div><span class="chk-text">Select the service and complete registration.</span></li>
+<li class="chk-row" onclick="check(event,'cl9',0,8)"><div class="chk-box"></div><span class="chk-text">Select the hub in the app and go to the Wi-Fi registration screen.</span></li>
+<li class="chk-row" onclick="check(event,'cl9',1,8)"><div class="chk-box"></div><div><span class="chk-text">Select the Wi-Fi network to use and enter the password.</span><div class="sub-note">Galaxy (Android): available Wi-Fi list is shown automatically / iPhone (iOS): the device must already be connected to the target Wi-Fi.</div></div></li>
+<li class="chk-row" onclick="check(event,'cl9',2,8)"><div class="chk-box"></div><span class="chk-text">Select the service and complete registration.</span></li>
 </ul>
 <div class="video-card" onclick="openVideo('hub-register.mp4','허브 Wi-Fi 등록 예시')">
 <div class="video-thumb-wrap">
@@ -676,14 +628,62 @@
 </div>
 <div class="sec-title">Add Controllers · Sensors</div>
 <ul class="chklist" id="cl9b">
-<li class="chk-row" onclick="check(event,'cl9b',0,9)"><div class="chk-box"></div><span class="chk-text">Select the registered hub, then tap <strong>[Add Device]</strong>.</span></li>
-<li class="chk-row" onclick="check(event,'cl9b',1,9)"><div class="chk-box"></div><span class="chk-text">Find and add the controllers and sensors to register to that hub from the list.</span></li>
+<li class="chk-row" onclick="check(event,'cl9b',0,8)"><div class="chk-box"></div><span class="chk-text">Select the registered hub, then tap <strong>[Add Device]</strong>.</span></li>
+<li class="chk-row" onclick="check(event,'cl9b',1,8)"><div class="chk-box"></div><span class="chk-text">Find and add the controllers and sensors to register to that hub from the list.</span></li>
 </ul>
 <div class="video-card" onclick="openVideo('device-register.mp4','컨트롤러·센서 추가 예시')">
 <div class="video-thumb-wrap">
 <div class="video-play"></div>
 </div>
 <div class="video-label">Add Controller/Sensor Example (tap to play video)</div>
+</div>
+<div class="step-prog" id="sp8" style="display:none"><div class="step-prog-label" id="sl8"></div><div class="step-prog-bar"><div class="step-prog-fill" id="sf8"></div></div></div>
+<button class="done-btn" id="db8" onclick="markDone(event,8)">✓ Done</button>
+</div></div>
+</div>
+<!-- 9. 기기 설치 (협력사 - 단계 추가 및 센서 멘트 수정) -->
+<div class="card owner-p" id="c9" onclick="toggle(9)">
+<div class="card-head">
+<div class="step-num" id="n9">9</div>
+<div class="card-info"><strong>③ Device Installation</strong><span>Controller · Hub · Sensor</span></div>
+<span class="chip chip-p">Partner</span>
+<svg class="chevron" viewbox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
+</div>
+<div class="panel"><div class="panel-inner">
+<div class="sec-title">Controller Installation</div>
+<ul class="chklist" id="cl8">
+<li class="chk-row" onclick="check(event,'cl8',0,9)"><div class="chk-box"></div><div><span class="chk-text">Insert the batteries into the controller.</span></div></li>
+<li class="chk-row" onclick="check(event,'cl8',1,9)"><div class="chk-box"></div><div><span class="chk-text">Select the protocol matching the AC manufacturer.</span><div class="sub-note">Samsung: C / LG: A / Carrier: try each protocol one by one to find the one that works.</div></div></li>
+<li class="chk-row" onclick="check(event,'cl8',2,9)"><div class="chk-box"></div><span class="chk-text">Bring the controller close to the AC and run a Bluetooth-based control test. (standalone test, no hub registration)</span></li>
+<div class="video-card" onclick="openVideo('c-test.mp4','블루투스 제어 테스트 예시')">
+<div class="video-thumb-wrap"><div class="video-play"></div></div>
+<div class="video-label">Bluetooth Control Test Example (tap to play video)</div>
+</div>
+<li class="chk-row" onclick="check(event,'cl8',3,9)"><div class="chk-box"></div><span class="chk-text">Check that the controlled values match the AC's LED display (temperature, fan speed).</span></li>
+<li class="chk-row" onclick="check(event,'cl8',4,9)"><div class="chk-box"></div><div><span class="chk-text">Attach the controller facing the IR receiver.</span><div class="sub-note">Install parallel to the IR receiver / not over the filter / apply an appropriate amount of silicone / fix firmly to prevent falling.</div></div></li>
+<button class="ppt-btn" onclick="openPpt(event)">View Install Example</button>
+<li class="chk-row" onclick="check(event,'cl8',5,9)"><div class="chk-box"></div><span class="chk-text">After attaching, run the control test once more to confirm normal operation.</span></li>
+</ul>
+<div class="sec-title">Hub Installation</div>
+<ul class="chklist" id="cl8b">
+<li class="chk-row" onclick="check(event,'cl8b',0,9)"><div class="chk-box"></div><span class="chk-text">Check the signal strength (dBm) with the controllers and sensors, and choose a spot with a good signal.</span></li>
+<li class="chk-row" onclick="check(event,'cl8b',1,9)"><div class="chk-box"></div><div><span class="chk-text">Fix the hub in place.</span><div class="sub-note">Install in an open spot with good signal (not in enclosed spaces like drawers) / fix firmly so it doesn't move.</div></div></li>
+</ul>
+<button class="ppt-btn" onclick="openPpt(event)">View Install Example</button>
+<div class="sec-title">Sensor Installation</div>
+<ul class="chklist" id="cl8c">
+<li class="chk-row" onclick="check(event,'cl8c',0,9)"><div class="chk-box"></div><span class="chk-text">Insert the batteries into the sensor.</span></li>
+<li class="chk-row" onclick="check(event,'cl8c',1,9)"><div class="chk-box"></div><div><span class="chk-text">Attach the sensor near the matched AC per the installation standards.</span><div class="sub-note">Avoid outside air, direct airflow, metal plates, heat-emitting devices, and entrances / install in an open spot / keep it visually aligned / seated: 1.3m from floor / standing: 1.5m.</div></div></li>
+</ul>
+<button class="ppt-btn" onclick="openPpt(event)">View Install Example</button>
+<div class="sec-title">Optional — Additional SeedN Router Install</div>
+<ul class="chklist" id="cl9c">
+<li class="chk-row" onclick="check(event,'cl9c',0,9)"><div class="chk-box"></div><span class="chk-text">Skip this item if the customer's own router is used.</span></li>
+<li class="chk-row" onclick="check(event,'cl9c',1,9)"><div class="chk-box"></div><div><span class="chk-text">Install an additional SeedN router.</span><div class="sub-note">Connect to the main router by cable (if wireless, a reason must be shared) / attach sticker / complete setup / verify normal communication.</div></div></li>
+</ul>
+<div class="ppt-row">
+<button class="ppt-btn" onclick="openPpt(event,'https://docs.google.com/presentation/d/12HZrbRERfryCQXImDqffDcD9hFtehrvX/preview')">View Install Example</button>
+<button class="ppt-btn" onclick="openPpt(event,'https://docs.google.com/presentation/d/1PpMdTmujSE-3FShN8LdEnTMEDSfHw1ZN/preview')">View Setup Guide</button>
 </div>
 <div class="step-prog" id="sp9" style="display:none"><div class="step-prog-label" id="sl9"></div><div class="step-prog-bar"><div class="step-prog-fill" id="sf9"></div></div></div>
 <button class="done-btn" id="db9" onclick="markDone(event,9)">✓ Done</button>
@@ -1092,7 +1092,7 @@ function load() {
 // 단계에 속한 모든 체크리스트 ID 목록 (1, 2, 3, 5번은 빈 배열로 변경하여 체크 없이 바로 통과)
 const stepLists = {
   1:[], 2:[], 3:[], 4:['cl4'], 5:[],
-  6:['cl6'], 7:['cl7'], 8:['cl8','cl8b','cl8c','cl9c'], 9:['cl9','cl9b'],
+  6:['cl6'], 7:['cl7'], 8:['cl9','cl9b'], 9:['cl8','cl8b','cl8c','cl9c'],
   10:['cl10'], 11:['cl11'], 12:['cl12','cl12b','cl12c','cl12d','cl12e','cl12f','cl12g'],
   13:['cl13'], 14:['cl14'], 15:['cl15'],
   16:['cl16a','cl16b','cl16c'], 17:['cl17']
