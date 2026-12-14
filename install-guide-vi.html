@@ -473,7 +473,7 @@
 </div>
 <div class="prog-row">
 <div class="prog-outer"><div class="prog-inner" id="progBar"></div></div>
-<span class="prog-label" id="progLabel">0 / 17</span>
+<span class="prog-label" id="progLabel">0 / 16</span>
 <button class="btn-reset" onclick="resetAll()">Đặt lại</button>
 </div>
   <div class="lang-row"><span class="lang-switch"><a href="%EC%84%A4%EC%B9%98_%ED%94%8C%EB%A1%9C%EC%9A%B0_%EA%B0%80%EC%9D%B4%EB%93%9C.html">한국어</a><a href="install-guide-en.html">English</a><span class="cur">Tiếng Việt</span></span></div>
@@ -799,7 +799,7 @@
 <ul class="chklist" id="cl12e">
 <li class="chk-row" onclick="check(event,'cl12e',0,12)"><div class="chk-box"></div><div><span class="chk-text"><strong>Hỏng</strong> — Bật công tắc này khi không thể điều khiển từ xa do máy lạnh hoặc mắt nhận IR bị hỏng.</span><div class="sub-note">Ghi kèm lý do hỏng.</div></div></li>
 </ul>
-<div class="video-card" onclick="openVideo('broken.mp4','Ví dụ cài đặt Hỏng')">
+<div class="video-card" onclick="openVideo('breakdown.mp4','Ví dụ cài đặt Hỏng')">
 <div class="video-thumb-wrap"><div class="video-play"></div></div>
 <div class="video-label">Ví dụ cài đặt Hỏng (chạm để xem video)</div>
 </div>
@@ -870,13 +870,34 @@
 <button class="done-btn" id="db13" onclick="markDone(event,13)">✓ Hoàn tất</button>
 </div></div>
 </div>
-<!-- ═══ 검증 ═══ -->
-<div class="phase">Xác minh</div>
-<div class="arrow">↕ Yêu cầu xác minh</div>
-<!-- 14. 설치 검증 요청 (협력사) -->
+<!-- 14. 환경 정보 입력 (협력사) -->
 <div class="card owner-p" id="c14" onclick="toggle(14)">
 <div class="card-head">
 <div class="step-num" id="n14">14</div>
+<div class="card-info"><strong>⑧ Nhập thông tin môi trường</strong><span>Thông tin môi trường theo máy lạnh / không gian</span></div>
+<span class="chip chip-p">Đối tác</span>
+<svg class="chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+</div>
+<div class="panel"><div class="panel-inner">
+<div class="sec-title">Quy trình</div>
+<ul class="chklist" id="clenv">
+<li class="chk-row" onclick="check(event,'clenv',0,14)"><div class="chk-box"></div><span class="chk-text">Ghi lại thông tin, tình trạng của máy lạnh và đặc điểm của không gian.</span></li>
+</ul>
+<div id="sp14" class="step-prog" style="display:none"><div class="step-prog-label" id="sl14"></div><div class="step-prog-bar"><div class="step-prog-fill" id="sf14"></div></div></div>
+<div class="video-card" onclick="openVideo('env-register.mp4','Ví dụ nhập thông tin môi trường')">
+<div class="video-thumb-wrap"><div class="video-play"></div></div>
+<div class="video-label">Ví dụ nhập thông tin môi trường (chạm để xem video)</div>
+</div>
+<button class="done-btn" id="db14" onclick="markDone(event,14)">✓ Hoàn tất</button>
+</div></div>
+</div>
+<!-- ═══ 검증 ═══ -->
+<div class="phase">Xác minh</div>
+<div class="arrow">↕ Yêu cầu xác minh</div>
+<!-- 15. 설치 검증 요청 (협력사) -->
+<div class="card owner-p" id="c15" onclick="toggle(15)">
+<div class="card-head">
+<div class="step-num" id="n15">15</div>
 <div class="card-info"><strong>Yêu cầu xác minh lắp đặt</strong><span>Kênh KakaoTalk SeedN Crew</span></div>
 <span class="chip chip-p">Đối tác</span>
 <svg class="chevron" viewbox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
@@ -884,19 +905,19 @@
 <div class="panel"><div class="panel-inner">
 <div class="sec-title">Quy trình</div>
 <ul class="chklist" id="cl14">
-<li class="chk-row" onclick="check(event,'cl14',0,14)"><div class="chk-box"></div><span class="chk-text">Yêu cầu xác minh hiện trường qua kênh KakaoTalk <strong>"SeedN Crew"</strong> của SeedN.</span></li>
+<li class="chk-row" onclick="check(event,'cl14',0,15)"><div class="chk-box"></div><span class="chk-text">Yêu cầu xác minh hiện trường qua kênh KakaoTalk <strong>"SeedN Crew"</strong> của SeedN.</span></li>
 </ul>
-<div class="step-prog" id="sp14" style="display:none"><div class="step-prog-label" id="sl14"></div><div class="step-prog-bar"><div class="step-prog-fill" id="sf14"></div></div></div>
+<div class="step-prog" id="sp15" style="display:none"><div class="step-prog-label" id="sl15"></div><div class="step-prog-bar"><div class="step-prog-fill" id="sf15"></div></div></div>
 <div class="warn"><strong>⚠ Không rời đi trước khi xác minh xong</strong>Chỉ tiến hành bước tiếp theo sau khi SeedN xác nhận không có vấn đề.</div>
 <a href="done-1.jpg" rel="noopener" target="_blank"><img alt="설치 검증 요청 예시" class="step-img" src="done-1.jpg"/></a>
 <div class="img-cap">Ví dụ yêu cầu xác minh (chạm để phóng to)</div>
-<button class="done-btn" id="db14" onclick="markDone(event,14)">✓ Hoàn tất</button>
+<button class="done-btn" id="db15" onclick="markDone(event,15)">✓ Hoàn tất</button>
 </div></div>
 </div>
-<!-- 15. 설치 검증 (씨드앤) -->
-<div class="card owner-s" id="c15" onclick="toggle(15)">
+<!-- 16. 설치 검증 (씨드앤) -->
+<div class="card owner-s" id="c16" onclick="toggle(16)">
 <div class="card-head">
-<div class="step-num" id="n15">15</div>
+<div class="step-num" id="n16">16</div>
 <div class="card-info"><strong>Xác minh lắp đặt</strong><span>Xác minh qua kênh KakaoTalk</span></div>
 <span class="chip chip-s">SeedN</span>
 <svg class="chevron" viewbox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
@@ -904,20 +925,20 @@
 <div class="panel"><div class="panel-inner">
 <div class="sec-title">Quy trình</div>
 <ul class="chklist" id="cl15">
-<li class="chk-row" onclick="check(event,'cl15',0,15)"><div class="chk-box"></div><span class="chk-text">Dựa trên ảnh và dữ liệu đối tác gửi, SeedN giám sát từ xa cường độ tín hiệu không dây và tình trạng hoạt động của thiết bị.</span></li>
-<li class="chk-row" onclick="check(event,'cl15',1,15)"><div class="chk-box"></div><span class="chk-text">Nếu không có vấn đề, SeedN thông báo <strong>'Đã duyệt xác minh'</strong>qua chat KakaoTalk.</span></li>
+<li class="chk-row" onclick="check(event,'cl15',0,16)"><div class="chk-box"></div><span class="chk-text">Dựa trên ảnh và dữ liệu đối tác gửi, SeedN giám sát từ xa cường độ tín hiệu không dây và tình trạng hoạt động của thiết bị.</span></li>
+<li class="chk-row" onclick="check(event,'cl15',1,16)"><div class="chk-box"></div><span class="chk-text">Nếu không có vấn đề, SeedN thông báo <strong>'Đã duyệt xác minh'</strong>qua chat KakaoTalk.</span></li>
 </ul>
-<div class="step-prog" id="sp15" style="display:none"><div class="step-prog-label" id="sl15"></div><div class="step-prog-bar"><div class="step-prog-fill" id="sf15"></div></div></div>
-<button class="done-btn" id="db15" onclick="markDone(event,15)">✓ Hoàn tất</button>
+<div class="step-prog" id="sp16" style="display:none"><div class="step-prog-label" id="sl16"></div><div class="step-prog-bar"><div class="step-prog-fill" id="sf16"></div></div></div>
+<button class="done-btn" id="db16" onclick="markDone(event,16)">✓ Hoàn tất</button>
 </div></div>
 </div>
 <div class="arrow">↕ Hoàn tất xác minh</div>
 <!-- ═══ 고객 안내 ═══ -->
 <div class="phase">Hướng dẫn khách hàng</div>
-<!-- 16. 계정 생성 · 사용법 안내 (협력사 - 사진 위치 개별 재배치 및 스마트락/AI 인라인화) -->
-<div class="card owner-p" id="c16" onclick="toggle(16)">
+<!-- 17. 계정 생성 · 사용법 안내 (협력사 - 사진 위치 개별 재배치 및 스마트락/AI 인라인화) -->
+<div class="card owner-p" id="c17" onclick="toggle(17)">
 <div class="card-head">
-<div class="step-num" id="n16">16</div>
+<div class="step-num" id="n17">17</div>
 <div class="card-info"><strong>Tạo tài khoản · Hướng dẫn sử dụng</strong><span>Tạo tài khoản app &amp; giải thích tính năng</span></div>
 <span class="chip chip-p">Đối tác</span>
 <svg class="chevron" viewbox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
@@ -927,10 +948,10 @@
 <div class="sec-title">Tạo tài khoản mới</div>
 <div class="sub-note">Với khách hàng mới, cần tạo tài khoản.</div>
 <ul class="chklist" id="cl16a">
-<li class="chk-row" onclick="check(event,'cl16a',0,16)"><div class="chk-box"></div><span class="chk-text">PartnersApp → cửa hàng [Xem địa điểm] → chọn tab <strong>[Tài khoản]</strong> .</span></li>
-<li class="chk-row" onclick="check(event,'cl16a',1,16)"><div class="chk-box"></div><span class="chk-text">Ở góc trên phải, nhấn <strong>[+]</strong> → <strong>[Tạo tài khoản]</strong>.</span></li>
-<li class="chk-row" onclick="check(event,'cl16a',2,16)"><div class="chk-box"></div><div><span class="chk-text">Nhập địa chỉ email và mật khẩu của khách hàng.</span><div class="sub-note">Mật khẩu ban đầu thường là <strong>a1234567!</strong></div></div></li>
-<li class="chk-row" onclick="check(event,'cl16a',3,16)"><div class="chk-box"></div><div><span class="chk-text">Chọn vai trò (quyền), rồi nhấn <strong>[Tạo]</strong>.</span><div class="sub-note">Master: 1 người/cửa hàng / Senior·Junior: không giới hạn số lượng.</div></div></li>
+<li class="chk-row" onclick="check(event,'cl16a',0,17)"><div class="chk-box"></div><span class="chk-text">PartnersApp → cửa hàng [Xem địa điểm] → chọn tab <strong>[Tài khoản]</strong> .</span></li>
+<li class="chk-row" onclick="check(event,'cl16a',1,17)"><div class="chk-box"></div><span class="chk-text">Ở góc trên phải, nhấn <strong>[+]</strong> → <strong>[Tạo tài khoản]</strong>.</span></li>
+<li class="chk-row" onclick="check(event,'cl16a',2,17)"><div class="chk-box"></div><div><span class="chk-text">Nhập địa chỉ email và mật khẩu của khách hàng.</span><div class="sub-note">Mật khẩu ban đầu thường là <strong>a1234567!</strong></div></div></li>
+<li class="chk-row" onclick="check(event,'cl16a',3,17)"><div class="chk-box"></div><div><span class="chk-text">Chọn vai trò (quyền), rồi nhấn <strong>[Tạo]</strong>.</span><div class="sub-note">Master: 1 người/cửa hàng / Senior·Junior: không giới hạn số lượng.</div></div></li>
 </ul>
 <div class="video-card" onclick="openVideo('new-p.mp4','신규 계정 생성 예시')">
 <div class="video-thumb-wrap"><div class="video-play"></div></div>
@@ -939,9 +960,9 @@
 <div class="sec-title">Gán tài khoản có sẵn</div>
 <div class="sub-note">Với khách hàng cũ, gán tài khoản họ đang dùng.</div>
 <ul class="chklist" id="cl16b">
-<li class="chk-row" onclick="check(event,'cl16b',0,16)"><div class="chk-box"></div><span class="chk-text">Ở góc trên phải, nhấn <strong>[+]</strong> → <strong>[Gán tài khoản]</strong>.</span></li>
-<li class="chk-row" onclick="check(event,'cl16b',1,16)"><div class="chk-box"></div><span class="chk-text">Tìm bằng cách nhập chính xác đầy đủ tên hoặc địa chỉ email.</span></li>
-<li class="chk-row" onclick="check(event,'cl16b',2,16)"><div class="chk-box"></div><span class="chk-text">Chọn vai trò (quyền), rồi nhấn <strong>[Áp dụng]</strong>.</span></li>
+<li class="chk-row" onclick="check(event,'cl16b',0,17)"><div class="chk-box"></div><span class="chk-text">Ở góc trên phải, nhấn <strong>[+]</strong> → <strong>[Gán tài khoản]</strong>.</span></li>
+<li class="chk-row" onclick="check(event,'cl16b',1,17)"><div class="chk-box"></div><span class="chk-text">Tìm bằng cách nhập chính xác đầy đủ tên hoặc địa chỉ email.</span></li>
+<li class="chk-row" onclick="check(event,'cl16b',2,17)"><div class="chk-box"></div><span class="chk-text">Chọn vai trò (quyền), rồi nhấn <strong>[Áp dụng]</strong>.</span></li>
 </ul>
 <div class="warn"><strong>⚠ Lưu ý khi tìm</strong>Nhập một phần văn bản sẽ không ra kết quả. Phải nhập chính xác đầy đủ tên hoặc email.</div>
 <div class="video-card" onclick="openVideo('user-register.mp4','기존 계정 배정 예시')">
@@ -952,7 +973,7 @@
 <div class="sec-title">Hướng dẫn khách hàng sử dụng</div><div class="app-dl-row"><a class="app-dl-btn" href="https://link24.kr/A46NQa8" target="_blank" rel="noopener">📱 Tải cho iOS</a><a class="app-dl-btn android" href="https://link24.kr/YfSSXa" target="_blank" rel="noopener">🤖 Tải cho Android</a></div>
 <ul class="chklist" id="cl16c">
 <!-- 1번 항목 아래 사진 배치 -->
-<li class="chk-row" onclick="check(event,'cl16c',0,16)">
+<li class="chk-row" onclick="check(event,'cl16c',0,17)">
 <div class="chk-box"></div>
 <div style="flex:1;">
 <span class="chk-text">① Cách điều khiển — điều khiển máy lạnh trực tiếp trên app; thử thực tế cùng khách hàng.</span>
@@ -963,7 +984,7 @@
 <div class="video-label">Ví dụ cách điều khiển (chạm để xem video)</div>
 </div>
 <!-- 2번 항목 아래 사진 배치 -->
-<li class="chk-row" onclick="check(event,'cl16c',1,16)">
+<li class="chk-row" onclick="check(event,'cl16c',1,17)">
 <div class="chk-box"></div>
 <div style="flex:1;">
 <span class="chk-text">② Cách đăng ký lịch — hướng dẫn cách đăng ký lịch vận hành tự động.</span>
@@ -974,7 +995,7 @@
 <div class="video-label">Ví dụ đăng ký lịch (chạm để xem video)</div>
 </div>
 <!-- 3번 항목 아래 사진 배치 -->
-<li class="chk-row" onclick="check(event,'cl16c',2,16)">
+<li class="chk-row" onclick="check(event,'cl16c',2,17)">
 <div class="chk-box"></div>
 <div style="flex:1;">
 <span class="chk-text">③ Hướng dẫn tài khoản — hướng dẫn cách kiểm tra tài khoản và đổi mật khẩu.</span>
@@ -985,7 +1006,7 @@
 <div class="video-label">Ví dụ hướng dẫn tài khoản (chạm để xem video)</div>
 </div>
 <!-- 4번 항목 아래 스마트락 상세 인라인 배치 (버블링 방지 추가) -->
-<li class="chk-row" onclick="check(event,'cl16c',3,16)">
+<li class="chk-row" onclick="check(event,'cl16c',3,17)">
 <div class="chk-box"></div>
 <div style="flex:1;">
 <span class="chk-text">④ Giải thích tính năng SmartLock, xác nhận khách có muốn dùng không, rồi báo cho SeedN.</span>
@@ -1011,7 +1032,7 @@
 </div>
 </li>
 <!-- 5번 항목 아래 AI 기능 상세 인라인 배치 (버블링 방지 추가) -->
-<li class="chk-row" onclick="check(event,'cl16c',4,16)">
+<li class="chk-row" onclick="check(event,'cl16c',4,17)">
 <div class="chk-box"></div>
 <div style="flex:1;">
 <span class="chk-text">⑤ Giải thích tính năng AI, xác nhận khách có muốn dùng không, rồi báo cho SeedN.</span>
@@ -1038,16 +1059,16 @@
 </div>
 </li>
 </ul>
-<div class="step-prog" id="sp16" style="display:none"><div class="step-prog-label" id="sl16"></div><div class="step-prog-bar"><div class="step-prog-fill" id="sf16"></div></div></div>
-<button class="done-btn" id="db16" onclick="markDone(event,16)">✓ Hoàn tất</button>
+<div class="step-prog" id="sp17" style="display:none"><div class="step-prog-label" id="sl17"></div><div class="step-prog-bar"><div class="step-prog-fill" id="sf17"></div></div></div>
+<button class="done-btn" id="db17" onclick="markDone(event,17)">✓ Hoàn tất</button>
 </div></div>
 </div>
 <!-- ═══ 설치 완료 ═══ -->
 <div class="phase">Hoàn tất lắp đặt</div>
-<!-- 17. 철수 (협력사) -->
-<div class="card owner-p" id="c17" onclick="toggle(17)">
+<!-- 18. 철수 (협력사) -->
+<div class="card owner-p" id="c18" onclick="toggle(18)">
 <div class="card-head">
-<div class="step-num" id="n17">17</div>
+<div class="step-num" id="n18">18</div>
 <div class="card-info"><strong>Kết thúc &amp; rời đi</strong><span>Nhấn 'Đóng' trên Task</span></div>
 <span class="chip chip-p">Đối tác</span>
 <svg class="chevron" viewbox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
@@ -1055,11 +1076,11 @@
 <div class="panel"><div class="panel-inner">
 <div class="sec-title">Quy trình</div>
 <ul class="chklist" id="cl17">
-<li class="chk-row" onclick="check(event,'cl17',0,17)"><div class="chk-box"></div><span class="chk-text">Sau khi hoàn tất lắp đặt, nhấn <strong>[Xem công việc]</strong>, rồi nhấn nút Sửa ở góc trên bên phải.</span></li>
-<li class="chk-row" onclick="check(event,'cl17',1,17)"><div class="chk-box"></div><span class="chk-text">Ghi các lưu ý đặc biệt trong tab công việc rồi lưu.</span></li>
-<li class="chk-row" onclick="check(event,'cl17',2,17)"><div class="chk-box"></div><span class="chk-text"><strong>Đóng</strong> Nhấn nút để hoàn tất công việc.</span></li>
+<li class="chk-row" onclick="check(event,'cl17',0,18)"><div class="chk-box"></div><span class="chk-text">Sau khi hoàn tất lắp đặt, nhấn <strong>[Xem công việc]</strong>, rồi nhấn nút Sửa ở góc trên bên phải.</span></li>
+<li class="chk-row" onclick="check(event,'cl17',1,18)"><div class="chk-box"></div><span class="chk-text">Ghi các lưu ý đặc biệt trong tab công việc rồi lưu.</span></li>
+<li class="chk-row" onclick="check(event,'cl17',2,18)"><div class="chk-box"></div><span class="chk-text"><strong>Đóng</strong> Nhấn nút để hoàn tất công việc.</span></li>
 </ul>
-<div class="step-prog" id="sp17" style="display:none"><div class="step-prog-label" id="sl17"></div><div class="step-prog-bar"><div class="step-prog-fill" id="sf17"></div></div></div>
+<div class="step-prog" id="sp18" style="display:none"><div class="step-prog-label" id="sl18"></div><div class="step-prog-bar"><div class="step-prog-fill" id="sf18"></div></div></div>
 <div class="video-card" onclick="openVideo('finish.mp4','철수 예시')">
 <div class="video-thumb-wrap"><div class="video-play"></div></div>
 <div class="video-label">Ví dụ kết thúc (chạm để xem video)</div>
@@ -1067,13 +1088,13 @@
 <div class="warn"><strong>⚠ Lưu ý</strong>· Nếu chưa hoàn thành tất cả các mục, sẽ không thể đóng công việc.<br>· Nếu không đóng, nút Bắt đầu cho công việc ở cửa hàng kế tiếp sẽ không được kích hoạt.</div>
 <a href="failed-to-finish.jpg" rel="noopener" target="_blank"><img alt="Man hinh khong the dong" class="step-img" src="failed-to-finish.jpg"/></a>
 <div class="img-cap">Cách đóng công việc (chạm để phóng to)</div>
-<button class="done-btn" id="db17" onclick="markDone(event,17)">✓ Hoàn tất</button>
+<button class="done-btn" id="db18" onclick="markDone(event,18)">✓ Hoàn tất</button>
 </div></div>
 </div>
 <div class="spacer"></div>
 </div>
 <script>
-const TOTAL = 15; // 실질적으로 완료 가능한 액티브 단계의 총 개수
+const TOTAL = 16; // 실질적으로 완료 가능한 액티브 단계의 총 개수
 
 // 저장 구조: { stepDone: Set, checks: { "cl1": [true,false,...] } }
 let stepDone = new Set();
@@ -1100,8 +1121,8 @@ const stepLists = {
   1:[], 2:[], 3:[], 4:['cl4'], 5:[],
   6:['cl6'], 7:['cl7'], 8:['cl9','cl9b'], 9:['cl8','cl8b','cl8c','cl9c'],
   10:['cl10'], 11:['cl11'], 12:['cl12','cl12b','cl12c','cl12d','cl12e','cl12f','cl12g'],
-  13:['cl13'], 14:['cl14'], 15:['cl15'],
-  16:['cl16a','cl16b','cl16c'], 17:['cl17']
+  13:['cl13'], 14:['clenv'], 15:['cl14'], 16:['cl15'],
+  17:['cl16a','cl16b','cl16c'], 18:['cl17']
 };
 
 function getStepTotal(step) {
@@ -1228,7 +1249,7 @@ function resetAll() {
   document.querySelectorAll('.card').forEach(c => c.classList.remove('done','active'));
   document.querySelectorAll('.chk-row').forEach(r => r.classList.remove('checked'));
   document.querySelectorAll('.step-prog').forEach(el => el.style.display = 'none');
-  for (let i = 1; i <= 17; i++) {
+  for (let i = 1; i <= 18; i++) {
     const num = document.getElementById('n'+i);
     const btn = document.getElementById('db'+i);
     if (num) num.textContent = i;
@@ -1260,7 +1281,7 @@ for (const [lid, idxSet] of Object.entries(checks)) {
   idxSet.forEach(i => { if (rows[i]) rows[i].classList.add('checked'); });
 }
 // 진행률 복원
-for (let i = 1; i <= 17; i++) updateStepProg(i);
+for (let i = 1; i <= 18; i++) updateStepProg(i);
 updateProgress();
 
 // PPT 예시 모달

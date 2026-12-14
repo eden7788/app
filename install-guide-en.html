@@ -473,7 +473,7 @@
 </div>
 <div class="prog-row">
 <div class="prog-outer"><div class="prog-inner" id="progBar"></div></div>
-<span class="prog-label" id="progLabel">0 / 17</span>
+<span class="prog-label" id="progLabel">0 / 16</span>
 <button class="btn-reset" onclick="resetAll()">Reset</button>
 </div>
   <div class="lang-row"><span class="lang-switch"><a href="%EC%84%A4%EC%B9%98_%ED%94%8C%EB%A1%9C%EC%9A%B0_%EA%B0%80%EC%9D%B4%EB%93%9C.html">한국어</a><span class="cur">English</span><a href="install-guide-vi.html">Tiếng Việt</a></span></div>
@@ -799,7 +799,7 @@
 <ul class="chklist" id="cl12e">
 <li class="chk-row" onclick="check(event,'cl12e',0,12)"><div class="chk-box"></div><div><span class="chk-text"><strong>Broken</strong> — Enable this toggle when remote control is not possible due to an AC or IR receiver fault.</span><div class="sub-note">Also record the reason for the fault.</div></div></li>
 </ul>
-<div class="video-card" onclick="openVideo('broken.mp4','Broken Setting Example')">
+<div class="video-card" onclick="openVideo('breakdown.mp4','Broken Setting Example')">
 <div class="video-thumb-wrap"><div class="video-play"></div></div>
 <div class="video-label">Broken Setting Example (tap to play video)</div>
 </div>
@@ -870,13 +870,34 @@
 <button class="done-btn" id="db13" onclick="markDone(event,13)">✓ Done</button>
 </div></div>
 </div>
-<!-- ═══ 검증 ═══ -->
-<div class="phase">Verification</div>
-<div class="arrow">↕ Verification Request</div>
-<!-- 14. 설치 검증 요청 (협력사) -->
+<!-- 14. 환경 정보 입력 (협력사) -->
 <div class="card owner-p" id="c14" onclick="toggle(14)">
 <div class="card-head">
 <div class="step-num" id="n14">14</div>
+<div class="card-info"><strong>⑧ Environment Info Entry</strong><span>Environment info per AC / space</span></div>
+<span class="chip chip-p">Partner</span>
+<svg class="chevron" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+</div>
+<div class="panel"><div class="panel-inner">
+<div class="sec-title">Procedure</div>
+<ul class="chklist" id="clenv">
+<li class="chk-row" onclick="check(event,'clenv',0,14)"><div class="chk-box"></div><span class="chk-text">Record each AC's information and condition, and the characteristics of the space.</span></li>
+</ul>
+<div id="sp14" class="step-prog" style="display:none"><div class="step-prog-label" id="sl14"></div><div class="step-prog-bar"><div class="step-prog-fill" id="sf14"></div></div></div>
+<div class="video-card" onclick="openVideo('env-register.mp4','Environment Info Entry Example')">
+<div class="video-thumb-wrap"><div class="video-play"></div></div>
+<div class="video-label">Environment Info Entry Example (tap to play video)</div>
+</div>
+<button class="done-btn" id="db14" onclick="markDone(event,14)">✓ Done</button>
+</div></div>
+</div>
+<!-- ═══ 검증 ═══ -->
+<div class="phase">Verification</div>
+<div class="arrow">↕ Verification Request</div>
+<!-- 15. 설치 검증 요청 (협력사) -->
+<div class="card owner-p" id="c15" onclick="toggle(15)">
+<div class="card-head">
+<div class="step-num" id="n15">15</div>
 <div class="card-info"><strong>Request Installation Verification</strong><span>SeedN Crew KakaoTalk channel</span></div>
 <span class="chip chip-p">Partner</span>
 <svg class="chevron" viewbox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
@@ -884,19 +905,19 @@
 <div class="panel"><div class="panel-inner">
 <div class="sec-title">Procedure</div>
 <ul class="chklist" id="cl14">
-<li class="chk-row" onclick="check(event,'cl14',0,14)"><div class="chk-box"></div><span class="chk-text">Request on-site verification via SeedN's <strong>"SeedN Crew"</strong> KakaoTalk channel.</span></li>
+<li class="chk-row" onclick="check(event,'cl14',0,15)"><div class="chk-box"></div><span class="chk-text">Request on-site verification via SeedN's <strong>"SeedN Crew"</strong> KakaoTalk channel.</span></li>
 </ul>
-<div class="step-prog" id="sp14" style="display:none"><div class="step-prog-label" id="sl14"></div><div class="step-prog-bar"><div class="step-prog-fill" id="sf14"></div></div></div>
+<div class="step-prog" id="sp15" style="display:none"><div class="step-prog-label" id="sl15"></div><div class="step-prog-bar"><div class="step-prog-fill" id="sf15"></div></div></div>
 <div class="warn"><strong>⚠ Do not leave before verification is complete</strong>Proceed only after SeedN confirms there are no issues.</div>
 <a href="done-1.jpg" rel="noopener" target="_blank"><img alt="설치 검증 요청 예시" class="step-img" src="done-1.jpg"/></a>
 <div class="img-cap">Verification Request Example (tap to enlarge)</div>
-<button class="done-btn" id="db14" onclick="markDone(event,14)">✓ Done</button>
+<button class="done-btn" id="db15" onclick="markDone(event,15)">✓ Done</button>
 </div></div>
 </div>
-<!-- 15. 설치 검증 (씨드앤) -->
-<div class="card owner-s" id="c15" onclick="toggle(15)">
+<!-- 16. 설치 검증 (씨드앤) -->
+<div class="card owner-s" id="c16" onclick="toggle(16)">
 <div class="card-head">
-<div class="step-num" id="n15">15</div>
+<div class="step-num" id="n16">16</div>
 <div class="card-info"><strong>Installation Verification</strong><span>Verification via KakaoTalk channel</span></div>
 <span class="chip chip-s">SeedN</span>
 <svg class="chevron" viewbox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
@@ -904,20 +925,20 @@
 <div class="panel"><div class="panel-inner">
 <div class="sec-title">Procedure</div>
 <ul class="chklist" id="cl15">
-<li class="chk-row" onclick="check(event,'cl15',0,15)"><div class="chk-box"></div><span class="chk-text">Based on the photos and data submitted by the partner, SeedN remotely monitors wireless signal strength and whether the devices operate.</span></li>
-<li class="chk-row" onclick="check(event,'cl15',1,15)"><div class="chk-box"></div><span class="chk-text">If there are no issues, SeedN notifies <strong>'Verification Approved'</strong>via the KakaoTalk chat.</span></li>
+<li class="chk-row" onclick="check(event,'cl15',0,16)"><div class="chk-box"></div><span class="chk-text">Based on the photos and data submitted by the partner, SeedN remotely monitors wireless signal strength and whether the devices operate.</span></li>
+<li class="chk-row" onclick="check(event,'cl15',1,16)"><div class="chk-box"></div><span class="chk-text">If there are no issues, SeedN notifies <strong>'Verification Approved'</strong>via the KakaoTalk chat.</span></li>
 </ul>
-<div class="step-prog" id="sp15" style="display:none"><div class="step-prog-label" id="sl15"></div><div class="step-prog-bar"><div class="step-prog-fill" id="sf15"></div></div></div>
-<button class="done-btn" id="db15" onclick="markDone(event,15)">✓ Done</button>
+<div class="step-prog" id="sp16" style="display:none"><div class="step-prog-label" id="sl16"></div><div class="step-prog-bar"><div class="step-prog-fill" id="sf16"></div></div></div>
+<button class="done-btn" id="db16" onclick="markDone(event,16)">✓ Done</button>
 </div></div>
 </div>
 <div class="arrow">↕ Verification Complete</div>
 <!-- ═══ 고객 안내 ═══ -->
 <div class="phase">Customer Guidance</div>
-<!-- 16. 계정 생성 · 사용법 안내 (협력사 - 사진 위치 개별 재배치 및 스마트락/AI 인라인화) -->
-<div class="card owner-p" id="c16" onclick="toggle(16)">
+<!-- 17. 계정 생성 · 사용법 안내 (협력사 - 사진 위치 개별 재배치 및 스마트락/AI 인라인화) -->
+<div class="card owner-p" id="c17" onclick="toggle(17)">
 <div class="card-head">
-<div class="step-num" id="n16">16</div>
+<div class="step-num" id="n17">17</div>
 <div class="card-info"><strong>Account Creation · Usage Guide</strong><span>Create app account &amp; explain features</span></div>
 <span class="chip chip-p">Partner</span>
 <svg class="chevron" viewbox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
@@ -927,10 +948,10 @@
 <div class="sec-title">Create New Account</div>
 <div class="sub-note">For new customers, you need to create an account.</div>
 <ul class="chklist" id="cl16a">
-<li class="chk-row" onclick="check(event,'cl16a',0,16)"><div class="chk-box"></div><span class="chk-text">PartnersApp → store [View Location] → select the <strong>[Account]</strong> tab.</span></li>
-<li class="chk-row" onclick="check(event,'cl16a',1,16)"><div class="chk-box"></div><span class="chk-text">In the top right, tap <strong>[+]</strong> → <strong>[Create Account]</strong>.</span></li>
-<li class="chk-row" onclick="check(event,'cl16a',2,16)"><div class="chk-box"></div><div><span class="chk-text">Enter the customer's email address and password.</span><div class="sub-note">Initial password is usually <strong>a1234567!</strong></div></div></li>
-<li class="chk-row" onclick="check(event,'cl16a',3,16)"><div class="chk-box"></div><div><span class="chk-text">Select the role (permission), then tap <strong>[Create]</strong>.</span><div class="sub-note">Master: 1 per store / Senior·Junior: no limit.</div></div></li>
+<li class="chk-row" onclick="check(event,'cl16a',0,17)"><div class="chk-box"></div><span class="chk-text">PartnersApp → store [View Location] → select the <strong>[Account]</strong> tab.</span></li>
+<li class="chk-row" onclick="check(event,'cl16a',1,17)"><div class="chk-box"></div><span class="chk-text">In the top right, tap <strong>[+]</strong> → <strong>[Create Account]</strong>.</span></li>
+<li class="chk-row" onclick="check(event,'cl16a',2,17)"><div class="chk-box"></div><div><span class="chk-text">Enter the customer's email address and password.</span><div class="sub-note">Initial password is usually <strong>a1234567!</strong></div></div></li>
+<li class="chk-row" onclick="check(event,'cl16a',3,17)"><div class="chk-box"></div><div><span class="chk-text">Select the role (permission), then tap <strong>[Create]</strong>.</span><div class="sub-note">Master: 1 per store / Senior·Junior: no limit.</div></div></li>
 </ul>
 <div class="video-card" onclick="openVideo('new-p.mp4','신규 계정 생성 예시')">
 <div class="video-thumb-wrap"><div class="video-play"></div></div>
@@ -939,9 +960,9 @@
 <div class="sec-title">Assign Existing Account</div>
 <div class="sub-note">For existing customers, assign the account they already use.</div>
 <ul class="chklist" id="cl16b">
-<li class="chk-row" onclick="check(event,'cl16b',0,16)"><div class="chk-box"></div><span class="chk-text">In the top right, tap <strong>[+]</strong> → <strong>[Assign Account]</strong>.</span></li>
-<li class="chk-row" onclick="check(event,'cl16b',1,16)"><div class="chk-box"></div><span class="chk-text">Search by entering the full exact name or email address.</span></li>
-<li class="chk-row" onclick="check(event,'cl16b',2,16)"><div class="chk-box"></div><span class="chk-text">Select the role (permission), then tap <strong>[Apply]</strong>.</span></li>
+<li class="chk-row" onclick="check(event,'cl16b',0,17)"><div class="chk-box"></div><span class="chk-text">In the top right, tap <strong>[+]</strong> → <strong>[Assign Account]</strong>.</span></li>
+<li class="chk-row" onclick="check(event,'cl16b',1,17)"><div class="chk-box"></div><span class="chk-text">Search by entering the full exact name or email address.</span></li>
+<li class="chk-row" onclick="check(event,'cl16b',2,17)"><div class="chk-box"></div><span class="chk-text">Select the role (permission), then tap <strong>[Apply]</strong>.</span></li>
 </ul>
 <div class="warn"><strong>⚠ Search tip</strong>Partial text returns no results. Enter the full exact name or email.</div>
 <div class="video-card" onclick="openVideo('user-register.mp4','기존 계정 배정 예시')">
@@ -952,7 +973,7 @@
 <div class="sec-title">Customer Usage Guide</div><div class="app-dl-row"><a class="app-dl-btn" href="https://link24.kr/A46NQa8" target="_blank" rel="noopener">📱 Download for iOS</a><a class="app-dl-btn android" href="https://link24.kr/YfSSXa" target="_blank" rel="noopener">🤖 Download for Android</a></div>
 <ul class="chklist" id="cl16c">
 <!-- 1번 항목 아래 사진 배치 -->
-<li class="chk-row" onclick="check(event,'cl16c',0,16)">
+<li class="chk-row" onclick="check(event,'cl16c',0,17)">
 <div class="chk-box"></div>
 <div style="flex:1;">
 <span class="chk-text">① Control method — control the AC directly in the app; run a real test together with the customer.</span>
@@ -963,7 +984,7 @@
 <div class="video-label">Control Method Example (tap to play video)</div>
 </div>
 <!-- 2번 항목 아래 사진 배치 -->
-<li class="chk-row" onclick="check(event,'cl16c',1,16)">
+<li class="chk-row" onclick="check(event,'cl16c',1,17)">
 <div class="chk-box"></div>
 <div style="flex:1;">
 <span class="chk-text">② Schedule registration — explain how to register automatic operation schedules.</span>
@@ -974,7 +995,7 @@
 <div class="video-label">Schedule Registration Example (tap to play video)</div>
 </div>
 <!-- 3번 항목 아래 사진 배치 -->
-<li class="chk-row" onclick="check(event,'cl16c',2,16)">
+<li class="chk-row" onclick="check(event,'cl16c',2,17)">
 <div class="chk-box"></div>
 <div style="flex:1;">
 <span class="chk-text">③ Account guide — explain how to check the account and change the password.</span>
@@ -985,7 +1006,7 @@
 <div class="video-label">Account Guide Example (tap to play video)</div>
 </div>
 <!-- 4번 항목 아래 스마트락 상세 인라인 배치 (버블링 방지 추가) -->
-<li class="chk-row" onclick="check(event,'cl16c',3,16)">
+<li class="chk-row" onclick="check(event,'cl16c',3,17)">
 <div class="chk-box"></div>
 <div style="flex:1;">
 <span class="chk-text">④ Explain the SmartLock feature, confirm whether the customer wants it, and report to SeedN.</span>
@@ -1011,7 +1032,7 @@
 </div>
 </li>
 <!-- 5번 항목 아래 AI 기능 상세 인라인 배치 (버블링 방지 추가) -->
-<li class="chk-row" onclick="check(event,'cl16c',4,16)">
+<li class="chk-row" onclick="check(event,'cl16c',4,17)">
 <div class="chk-box"></div>
 <div style="flex:1;">
 <span class="chk-text">⑤ Explain the AI feature, confirm whether the customer wants it, and report to SeedN.</span>
@@ -1038,16 +1059,16 @@
 </div>
 </li>
 </ul>
-<div class="step-prog" id="sp16" style="display:none"><div class="step-prog-label" id="sl16"></div><div class="step-prog-bar"><div class="step-prog-fill" id="sf16"></div></div></div>
-<button class="done-btn" id="db16" onclick="markDone(event,16)">✓ Done</button>
+<div class="step-prog" id="sp17" style="display:none"><div class="step-prog-label" id="sl17"></div><div class="step-prog-bar"><div class="step-prog-fill" id="sf17"></div></div></div>
+<button class="done-btn" id="db17" onclick="markDone(event,17)">✓ Done</button>
 </div></div>
 </div>
 <!-- ═══ 설치 완료 ═══ -->
 <div class="phase">Installation Complete</div>
-<!-- 17. 철수 (협력사) -->
-<div class="card owner-p" id="c17" onclick="toggle(17)">
+<!-- 18. 철수 (협력사) -->
+<div class="card owner-p" id="c18" onclick="toggle(18)">
 <div class="card-head">
-<div class="step-num" id="n17">17</div>
+<div class="step-num" id="n18">18</div>
 <div class="card-info"><strong>Wrap-up</strong><span>Tap 'Close' on the task</span></div>
 <span class="chip chip-p">Partner</span>
 <svg class="chevron" viewbox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
@@ -1055,11 +1076,11 @@
 <div class="panel"><div class="panel-inner">
 <div class="sec-title">Procedure</div>
 <ul class="chklist" id="cl17">
-<li class="chk-row" onclick="check(event,'cl17',0,17)"><div class="chk-box"></div><span class="chk-text">After finishing installation, tap <strong>[Review Job]</strong>, then tap the Edit button at the top right.</span></li>
-<li class="chk-row" onclick="check(event,'cl17',1,17)"><div class="chk-box"></div><span class="chk-text">Record any notes in the job tab and save.</span></li>
-<li class="chk-row" onclick="check(event,'cl17',2,17)"><div class="chk-box"></div><span class="chk-text"><strong>Close</strong> Tap the button to finalize the job.</span></li>
+<li class="chk-row" onclick="check(event,'cl17',0,18)"><div class="chk-box"></div><span class="chk-text">After finishing installation, tap <strong>[Review Job]</strong>, then tap the Edit button at the top right.</span></li>
+<li class="chk-row" onclick="check(event,'cl17',1,18)"><div class="chk-box"></div><span class="chk-text">Record any notes in the job tab and save.</span></li>
+<li class="chk-row" onclick="check(event,'cl17',2,18)"><div class="chk-box"></div><span class="chk-text"><strong>Close</strong> Tap the button to finalize the job.</span></li>
 </ul>
-<div class="step-prog" id="sp17" style="display:none"><div class="step-prog-label" id="sl17"></div><div class="step-prog-bar"><div class="step-prog-fill" id="sf17"></div></div></div>
+<div class="step-prog" id="sp18" style="display:none"><div class="step-prog-label" id="sl18"></div><div class="step-prog-bar"><div class="step-prog-fill" id="sf18"></div></div></div>
 <div class="video-card" onclick="openVideo('finish.mp4','철수 예시')">
 <div class="video-thumb-wrap"><div class="video-play"></div></div>
 <div class="video-label">Wrap-up Example (tap to play video)</div>
@@ -1067,13 +1088,13 @@
 <div class="warn"><strong>⚠ Caution</strong>· If not all items are completed, the job cannot be closed.<br>· If you don't close it, the Start button for the next store's job won't be enabled.</div>
 <a href="failed-to-finish.jpg" rel="noopener" target="_blank"><img alt="Cannot-close screen example" class="step-img" src="failed-to-finish.jpg"/></a>
 <div class="img-cap">How to close the job (tap to enlarge)</div>
-<button class="done-btn" id="db17" onclick="markDone(event,17)">✓ Done</button>
+<button class="done-btn" id="db18" onclick="markDone(event,18)">✓ Done</button>
 </div></div>
 </div>
 <div class="spacer"></div>
 </div>
 <script>
-const TOTAL = 15; // 실질적으로 완료 가능한 액티브 단계의 총 개수
+const TOTAL = 16; // 실질적으로 완료 가능한 액티브 단계의 총 개수
 
 // 저장 구조: { stepDone: Set, checks: { "cl1": [true,false,...] } }
 let stepDone = new Set();
@@ -1100,8 +1121,8 @@ const stepLists = {
   1:[], 2:[], 3:[], 4:['cl4'], 5:[],
   6:['cl6'], 7:['cl7'], 8:['cl9','cl9b'], 9:['cl8','cl8b','cl8c','cl9c'],
   10:['cl10'], 11:['cl11'], 12:['cl12','cl12b','cl12c','cl12d','cl12e','cl12f','cl12g'],
-  13:['cl13'], 14:['cl14'], 15:['cl15'],
-  16:['cl16a','cl16b','cl16c'], 17:['cl17']
+  13:['cl13'], 14:['clenv'], 15:['cl14'], 16:['cl15'],
+  17:['cl16a','cl16b','cl16c'], 18:['cl17']
 };
 
 function getStepTotal(step) {
@@ -1228,7 +1249,7 @@ function resetAll() {
   document.querySelectorAll('.card').forEach(c => c.classList.remove('done','active'));
   document.querySelectorAll('.chk-row').forEach(r => r.classList.remove('checked'));
   document.querySelectorAll('.step-prog').forEach(el => el.style.display = 'none');
-  for (let i = 1; i <= 17; i++) {
+  for (let i = 1; i <= 18; i++) {
     const num = document.getElementById('n'+i);
     const btn = document.getElementById('db'+i);
     if (num) num.textContent = i;
@@ -1260,7 +1281,7 @@ for (const [lid, idxSet] of Object.entries(checks)) {
   idxSet.forEach(i => { if (rows[i]) rows[i].classList.add('checked'); });
 }
 // 진행률 복원
-for (let i = 1; i <= 17; i++) updateStepProg(i);
+for (let i = 1; i <= 18; i++) updateStepProg(i);
 updateProgress();
 
 // PPT 예시 모달
